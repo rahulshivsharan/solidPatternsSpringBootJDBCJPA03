@@ -8,12 +8,13 @@ import com.cf.exception.UserRepositoryException;
 import com.cf.vo.UserVO;
 
 import jakarta.persistence.EntityManager;
+import jakarta.persistence.PersistenceContext;
 import jakarta.persistence.TypedQuery;
 
 
 public class JPAUserRepository implements UserRepository{
 
-	
+	@PersistenceContext
 	private EntityManager em;
 	
 	public JPAUserRepository(EntityManager em) {
